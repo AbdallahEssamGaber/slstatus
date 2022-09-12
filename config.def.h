@@ -70,5 +70,5 @@ static const char vol[] = "amixer get Master | awk -F'[][]' '/Left:/ {print $2}'
 static const struct arg args[] = {
 	/* function format          argument */
 	{ run_command, "Vol: %s | ",   vol},
-	{ datetime, "%s",           "%F %T" },
+	{ datetime, "%s",           "%a %d %b - %I:%M%p" },
 };

@@ -65,7 +65,7 @@ static const char unknown_str[] = "n/a";
  */
 
 
-static const char vol[] = "amixer get Master | awk -F'[][]' '/Left:/ {print $2}'";
+static const char vol[] = "pamixer --get-volume-human";
 
 static const struct arg args[] = {
 	/* function format          argument */
